@@ -9,7 +9,8 @@ public class HotelManagementSystem {
 
     static String url = "jdbc:mysql://localhost:3306/hotel";
     static String user = "root";
-    static String password = "Adinath*24";
+    static String password = System.getenv("DB_PASSWORD");
+
 
     static Connection con;
 
